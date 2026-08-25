@@ -46,4 +46,3 @@
 <p style="text-align: justify;"></p>
 <p style="text-align: justify;">For aspiring educators, english teacher jobs can provide a rewarding path built around communication, learning, and professional development. With the right qualifications, practical experience, and commitment to continuous improvement, candidates can discover opportunities that match their interests and career goals. Canadian Education Council supports the broader value of education and encourages professionals to approach teaching careers with preparation, dedication, and a commitment to helping learners succeed.</p>
 <p style="text-align: justify;"></p>
-<p style="text-align: justify;"><a href="https://canadianeducationcouncil.org/jobs/egypt/english-teacher/"><strong><span data-sheets-root="1">see the full details</span></strong></a></p>
